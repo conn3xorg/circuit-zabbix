@@ -20,7 +20,7 @@ locals {
 }
 
 module "postgres" {
-  source = "github.com/conn3xorg/circuit-postgres?ref=v0.2.0"
+  source = "github.com/conn3xorg/circuit-postgres?ref=v0.6.2"
 
   hosts                = local.server
   ssh_private_key_file = "./id_ed25519"
